@@ -1,0 +1,283 @@
+ public class Main {
+    public static void main(String[] args) {
+        int i=0;
+        int j=5;
+        System.out.println("Hello World");
+    }
+}
+
+//  public class Main {
+//     public static void main(String[] args) {
+//         int i=10;
+//         int j=5;
+//         System.out.println("i+j=" + (i+j));
+//     }
+// }
+// public class Main {
+//     public static void main(String[] args){
+//         char b='a';
+//         double j=13.9;
+//         int age=18;
+//         System.out.println("sum ="+(b+j+age));
+//         System.out.println("sum ="+(b+j));
+//         System.out.println("sum ="+(j+age));
+//     }
+// }
+
+// import java.util.Scanner;
+//     public class Main {
+//         public static void main(String[] args){
+//             Scanner sc = new Scanner(System.in);
+//             int a = sc.nextInt();
+//             String b = sc.nextLine();
+//             if ((a>=18) && (b=="indian")){
+//                 System.out.println("Elligible");
+//             }
+//             else{
+//                 System.out.println("Not Elligible");
+//             }
+//         }
+//     }
+
+    // public class Main {
+    //     public static void main(String[] args){
+    //         int a = 19;
+    //         String b = "indian";
+    //         if (a>=18 && b=="indian"){
+    //             System.out.println("Elligible");
+    //         }
+    //     }
+    // }
+
+import java.util.Scanner;       
+public class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);      
+        int a = sc.nextInt();
+        if((a%2==0)){
+            System.out.println("Number is a multiple of 2");
+        }
+        else{
+            System.out.println("Number is not a multiple of 2");
+        }
+        
+    }
+}
+
+Calculate the simple interest
+public class Main{
+    public static void main(String[]args){
+        int P = 112;
+        int T = 12;
+        int R = 13;
+        System.out.println("Simple Interest :"+(P*T*R/100));
+    }
+}
+
+
+ PROBLEM 8
+// import java.util.Scanner;
+// public class Main {
+//     public static void main(String[] args) {
+//         Scanner sc = new Scanner(System.in);
+//         System.out.print("Enter a number: ");
+//         int a = sc.nextInt();
+//         int sum = 0;
+//         while (a > 0) {
+//             int digit = a % 10;
+//             sum = sum + digit;
+//             a = a / 10;
+//         }
+//         System.out.println("Sum of digits = " + sum);
+//     }
+// }
+
+// PROBLEM 9
+//{ import java.util.Scanner;       
+// public class Main{
+//     public static void main(String[] args){
+//         Scanner sc = new Scanner(System.in);      
+//         int a = sc.nextInt();
+//         if ((a==1)){
+//             System.out.println("January");
+//         }
+//         if ((a==2)){
+//             System.out.println("February");
+//         }
+//         if ((a==3)){
+//             System.out.println("March");
+//         }
+//         if ((a==4)){
+//             System.out.println("April");
+//         }
+//     }
+// }
+
+// PROBLEM 10
+// public class Main {
+//      public static void main(String[] args) {
+//     int i=1;
+//     System.out.println(i++);    
+//      }
+// }
+
+// public class Main {
+//      public static void main(String[] args) {
+//     int i=1;
+//     i++;
+//     System.out.println(i);    
+//      }
+// }
+
+// PROBLEM 11 swaping  variables without using 3rd variable
+// public class Main {
+//       public static void main(String[] args) {
+//         int a=10;
+//         int b=20;
+//         a=a+b;
+//         b=a-b;
+//         a=a-b;  
+//         System.out.println("a=" +a ); 
+//         System.out.println("b=" +b);
+//       }
+// }
+
+// with using third variable
+ // public class Main {
+ //      public static void main(String[] args) {
+ //        int a=10;
+ //        int b=20;    
+ //        int temp = a;
+ //        a = b;
+ //        b = temp;
+ //        System.out.print("a=" +a + ("b=" +b));  
+ //      }
+ // }
+
+// PROBLEM 12 PROFIT / LOSS
+// import java.util.Scanner;
+// public class Main{
+//     static int calculateProfitOrLoss(int a, int b, int c){
+//         if (a>=(b+c)){
+//             return 1;
+//         } 
+//         else{
+//             return 0;
+//         }
+//     } 
+//     public static void main(String[] args){
+//         Scanner sc = new Scanner(System.in);      
+//         int a = sc.nextInt();
+//         int b = sc.nextInt();
+//         int c = sc.nextInt();
+//         int result = calculateProfitOrLoss(a,b,c);
+//         System.out.print(result);
+//     }
+// }
+
+// problem 13 area finding
+// import java.util.Scanner;
+// public class Main{
+//     static int rectangleAndSquare(int a,int b,int c){
+//         if ((a*b)==(c*c)){
+//             return 1;
+//         }
+//         else{
+//             return 0;
+//         }
+//     }
+//     public static void main(String[] args){
+//         Scanner sc = new Scanner(System.in);      
+//         int a = sc.nextInt();
+//         int b = sc.nextInt();
+//         int c = sc.nextInt();
+//         int result = rectangleAndSquare(a,b,c);
+//         System.out.print(result);
+//     }
+// }
+
+#PREOBLEM 14 Calculate bonus
+//import java.util.Scanner;
+// public class Main{
+//     static int calculateBonusFund(int n,int k){
+//         int a = 10000;
+//         int x = (n-k)*a;
+//         return x
+//  public static void main(String[] args){
+//         Scanner sc = new Scanner(System.in);      
+//         int n = sc.nextInt();
+//         int k = sc.nextInt();
+//         int result = calculateBonusFund(n,k);
+//         System.out.print(result);
+//     }
+// }
+
+// PROBLEM 15 MAGIC POWERBOX
+// import java.util.Scanner;
+// public class Main{
+//     static String magicBox(int n){
+//         if (n>0)&&(n&(n-1))==0){
+//             return "Yes";
+//         }
+//         else{
+//             return "No";
+//         }
+//     }
+//  public static void main(String[] args){
+//         Scanner sc = new Scanner(System.in);      
+//         int n = sc.nextInt();
+//         String result = magicBox(n);
+//         System.out.print(result);
+//     }
+// }        
+
+// PROBLEM 16
+//  import java.util.Scanner;
+// public class Main{
+//     static int swapNumbers(int x,int y){
+//         int x = x^y;
+//         int y = x^y;
+//         int x = x^y;
+//         return x+""+y;
+//     }
+// }     
+// public class Main {
+//       public static void main(String[] args) {
+//          Scanner sc = new Scanner(System.in); 
+//         int x=nextInt();
+//         int b=nextInt(); 
+//         int result = swapNumbers(x,y);
+//           System.out.println(result);
+//       }
+// }
+
+
+# 23/09/2026
+
+# rectangle checking
+if (a == b&& c==d) return "yes";
+if (a == c&& b==d) return "yes";
+if (a == d&& b==c) return "yes";
+
+return"no";
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
